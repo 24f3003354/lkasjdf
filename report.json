@@ -1,4 +1,7 @@
-[
+{
+  "version": 2,
+  "currency": "INR",
+  "levels": [
   {
     "region": "West",
     "revenue": 1892
@@ -16,3 +19,4 @@
     "revenue": 290
   }
 ]
+}
